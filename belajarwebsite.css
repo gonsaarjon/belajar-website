@@ -1,0 +1,168 @@
+body {
+    font-family: '', 'Arial Narrow', Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #0d6e0d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+
+}
+section {
+    padding: 40px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0  2px 6px rgba(0, 0, 0, 0.1);
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+}
+.card {
+    flex: 1;
+}
+body {
+    font-family: Arial, sans-serif,;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+
+}
+header {
+    background-color: #0d6e0d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+section {
+    padding: 20px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.header-content {display: flex;flex-direction: column;gap: 10px;}
+.nav {display: flex;gap: 15px;flex-wrap: wrap;}
+.nav a{color: #fff;text-decoration: none;font-weight: 600;opacity: .9;}
+.nav a:hover {opacity: 1;text-decoration: underline;}
+.container {max-width: 1000px;margin: auto;padding: 0 20px;}
+section .container {display: flex;gap: 20px;flex-wrap: wrap;margin: 20px auto;}
+.card {flex: 1 1 300px;}
+.btn {background: #0d6e0d;color: #fff;border: none;padding: 10px 14px;border-radius: 6px;cursor: pointer;}
+.btn :hover {filter: brightness(.95);}
+@media {max-width: 600px;} {header {
+    text-align: left;
+    padding: 20px 0;
+}
+.header-content h1{
+    font-size: 22px;
+}
+.header-content p{
+    font-size: 14px;
+}
+section.container {
+    flex-direction: column;
+}
+.nav {
+    flex-direction: column;
+    gap: 8px;
+}
+.btn {
+    width: 100%;
+}
+.nav {gap: 10px;}
+
+}
+main.container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    max-width: 1000px;
+    margin-top: 40px auto;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+.card h2 {
+    margin-bottom: 10px;
+}
+@media {max-width: 600px;} {
+    main.container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    header h1 {
+        font-size: 22px;
+    }
+    header p {
+        font-size: 14px;
+    }
+    .nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.card {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.card :hover {
+    transform: translate(-8px);
+    box-shadow: 0 8px  20px rgba(0,0,0,0.15);
+}
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+.foto-profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ==== FORM KONTAK ==== */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input, textarea {
+    padding: 10px;
+    font-size: 16px;
+}
+button {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
